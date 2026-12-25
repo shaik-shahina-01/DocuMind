@@ -1,0 +1,30 @@
+
+# Python environments
+.venv/
+.venv312/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Vector database
+chroma_db/
+
+# Local application data
+data/uploads/
+data/*.db
+data/sample.pdf
+data/sample.png
+data/scanned_sample.pdf
+
+# IDE settings
+.vscode/
+# Uploaded and sample PDF documents
+*.pdf
+# Local backup files
+main_backup.py
